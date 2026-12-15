@@ -1,16 +1,22 @@
-## Hi there 👋
+prim-Q.
 
-<!--
-**dyan-premeq/dyan-premeq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics Development / Tech Art. 
 
-Here are some ideas to get you started:
+**Focusing on**:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
+![Houdini](https://img.shields.io/badge/Houdini-FF4713?style=for-the-badge&logo=houdini&logoColor=white)
+![HLSL](https://img.shields.io/badge/HLSL-5C2D91?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMzIgMzIiPjxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik05LjUyNSAyMS45NDdINy41NlYxNy4xSDMuOTU4djQuODQ3SDJWMTAuMDQ0aDEuOTU4djQuNzQ4SDcuNTZ2LTQuNzQ4aDEuOTY1em03LjE2NyAwaC01LjE3OVYxMC4wNDRoMS45NTl2OS43MjloMy4yMnptLjc3LS40NTZ2LTIuNjU3YTMuNyAzLjcgMCAwIDAgMS4xNDYuOTA5YTIuOCAyLjggMCAwIDAgMS4yNDkuM2EyIDIgMCAwIDAgLjY0Ni0uMDkyYTEuMyAxLjMgMCAwIDAgLjQ2MS0uMjUyYTEgMSAwIDAgMCAuMjc2LS4zODJhMS4yIDEuMiAwIDAgMCAuMDkxLS40NzhhMS4zIDEuMyAwIDAgMC0uMTQ1LS42MjNhMS45IDEuOSAwIDAgMC0uNC0uNTA2YTQgNCAwIDAgMC0uNi0uNDQ4cS0uMzQ2LS4yMTUtLjc0Ni0uNDM5YTQuMDUgNC4wNSAwIDAgMS0xLjUxOS0xLjQxOWEzLjkgMy45IDAgMCAxLS41LTIuMDI2YTQuMiA0LjIgMCAwIDEgLjI3My0xLjZhMyAzIDAgMCAxIC43NDQtMS4xYTIuOSAyLjkgMCAwIDEgMS4wODgtLjYzNGE0LjIgNC4yIDAgMCAxIDEuMzEtLjJhNiA2IDAgMCAxIDEuMi4xMTFhMy44IDMuOCAwIDAgMSAuOTY3LjM0NXYyLjQ4MmEzIDMgMCAwIDAtLjQ3Ni0uMzY1YTMgMyAwIDAgMC0uNTMtLjI2MkEzIDMgMCAwIDAgMjEuNDYgMTJhMyAzIDAgMCAwLS41MTItLjA1YTIgMiAwIDAgMC0uNjA2LjA4N2ExLjQgMS40IDAgMCAwLS40NjEuMjQ1YTEuMSAxLjEgMCAwIDAtLjI5MS4zNzdhMS4xNCAxLjE0IDAgMCAwLS4xLjQ5NGExLjIgMS4yIDAgMCAwIC4xMTUuNTM2YTEuNyAxLjcgMCAwIDAgLjMyOC40NDhhMy41IDMuNSAwIDAgMCAuNTE1LjQxNXEuMzAxLjIwNC42ODYuNDE5YTcgNyAwIDAgMSAuOTM2LjYzNWEzLjcgMy43IDAgMCAxIC43MTMuNzU5YTMuMyAzLjMgMCAwIDEgLjQ1NS45NjdhNC42IDQuNiAwIDAgMSAuMTU4IDEuMjY2YTQuNCA0LjQgMCAwIDEtLjI3NyAxLjY3MmEyLjkgMi45IDAgMCAxLS43NDkgMS4xYTIuOCAyLjggMCAwIDEtMS4xLjZhNC43IDQuNyAwIDAgMS0xLjMyNS4xODJhNS41IDUuNSAwIDAgMS0xLjM2MS0uMTY2YTMuNCAzLjQgMCAwIDEtMS4xMjItLjQ5NU0zMCAyMS45NDdoLTUuMTc4VjEwLjA0NGgxLjk1OHY5LjcyOUgzMHoiLz48L3N2Zz4%3D)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+**Interests**:
+
+![Vulkan](https://img.shields.io/badge/Vulkan-A41E22?style=for-the-badge&logo=vulkan&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+
+![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
+![Substance Designer](https://img.shields.io/badge/Substance%20Designer-54A82B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAxLjVMMjEgNi43djEwLjZMMTIgMjIuNSAzIDE3LjNWNi43TDEyIDEuNXptMCAyLjNMNSA3Ljl2OC4ybDcgNC4xIDctNC4xVjcuOWwtNy00LjF6bS0zLjggNS40bDMuOC0yLjIgMy44IDIuMi0xLjUuOS0yLjMtMS4zLTIuMyAxLjMgNC42IDIuN3YyLjZsLTMuOCAyLjItMy44LTIuMiAxLjUtLjkgMi4zIDEuMyAyLjMtMS4zLTQuNi0yLjdWOS4yeiIvPjwvc3ZnPg%3D%3D)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI%2BPHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0ibTExNy41IDMzLjVsLjMtLjJjLS42LTEuMS0xLjUtMi4xLTIuNC0yLjZMNjcuMSAyLjljLS44LS41LTEuOS0uNy0zLjEtLjdzLTIuMy4zLTMuMS43bC00OCAyNy45Yy0xLjcgMS0yLjkgMy41LTIuOSA1LjR2NTUuN2MwIDEuMS4yIDIuMy45IDMuNGwtLjIuMWMuNS44IDEuMiAxLjUgMS45IDEuOWw0OC4yIDI3LjljLjguNSAxLjkuNyAzLjEuN3MyLjMtLjMgMy4xLS43bDQ4LTI3LjljMS43LTEgMi45LTMuNSAyLjktNS40VjM2LjFjLjEtLjggMC0xLjctLjQtMi42bS01My41IDcwYy0yMS44IDAtMzkuNS0xNy43LTM5LjUtMzkuNVM0Mi4yIDI0LjUgNjQgMjQuNWMxNC43IDAgMjcuNSA4LjEgMzQuMyAyMGwtMTMgNy41QzgxLjEgNDQuNSA3My4xIDM5LjUgNjQgMzkuNWMtMTMuNSAwLTI0LjUgMTEtMjQuNSAyNC41czExIDI0LjUgMjQuNSAyNC41YzkuMSAwIDE3LjEtNSAyMS4zLTEyLjRsMTIuOSA3LjZjLTYuOCAxMS44LTE5LjYgMTkuOC0zNC4yIDE5LjhNMTE1IDYyaC0zLjJsLS45IDRoNC4xdjVoLTVsLTEuMiA2aC00LjlsMS4yLTZoLTMuOGwtMS4yIDZoLTQuOGwxLjItNkg5NHYtNWgzLjVsLjktNEg5NHYtNWg1LjNsMS4yLTZoNC45bC0xLjIgNmgzLjhsMS4yLTZoNC44bC0xLjIgNmgyLjJ6bS0xMi43IDRoMy44bC45LTRoLTMuOHoiLz48L3N2Zz4%3D)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
